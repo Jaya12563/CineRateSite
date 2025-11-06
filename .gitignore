@@ -1,0 +1,34 @@
+# --- Node.js dependencies ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Environment files ---
+.env
+.env.local
+.env.*.local
+
+# --- Logs and temp files ---
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+
+# --- Build and cache directories ---
+dist/
+build/
+coverage/
+.cache/
+.tmp/
+
+# --- Editor files ---
+.vscode/
+.idea/
+*.swp

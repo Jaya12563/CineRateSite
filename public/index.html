@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Review System (with Auth)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1 class="site-title">🎥 CineRate <span class="tagline">Your Movie Review Hub</span></h1>
+      <div id="authArea"></div>
+    </header>
+
+    <div class="reel"></div> <!-- Decorative spinning reel -->
+
+    <!-- Auth forms -->
+    <section id="authForms" class="centered-section">
+      <div id="registerBox" class="auth-box" style="display:none;">
+        <h3>Register</h3>
+        <input id="reg_username" placeholder="Username" />
+        <input id="reg_email" placeholder="Email (optional)" />
+        <input id="reg_password" type="password" placeholder="Password" />
+        <div class="center-buttons">
+          <button id="btnRegister" class="primary">Create Account</button>
+        </div>
+      </div>
+
+      <div id="loginBox" class="auth-box" style="display:none;">
+        <h3>Login</h3>
+        <input id="login_username" placeholder="Username" />
+        <input id="login_password" type="password" placeholder="Password" />
+        <div class="center-buttons">
+          <button id="btnLogin" class="primary">Login</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Review form (visible only to logged-in users) -->
+    <section id="reviewSection" class="centered-section" style="margin-top:20px;">
+      <h2>Leave a Review</h2>
+      <form id="reviewForm" style="max-width:600px;">
+        <label for="movie_name">Movie Name:</label>
+<input type="text" id="movie_name" placeholder="Enter movie name" required />
+        <label for="rating">Rating:</label>
+        <select id="rating" required>
+          <option value="5">5 ★★★★★</option>
+          <option value="4">4 ★★★★</option>
+          <option value="3">3 ★★★</option>
+          <option value="2">2 ★★</option>
+          <option value="1">1 ★</option>
+        </select>
+        <textarea id="comment" placeholder="Your review (optional)"></textarea>
+        <div class="center-buttons">
+          <button type="submit" class="primary">Submit Review</button>
+        </div>
+      </form>
+    </section>
+
+    <section style="margin-top:20px;">
+      <h2>All Reviews</h2>
+      <div id="reviews" class="reviews-list"></div>
+    </section>
+
+    <p class="footer-hint">© 2025 CineRate — Powered by Node.js & MySQL</p>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
